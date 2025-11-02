@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+int main(){
+    int n;
+    cin>>n;
+    n=n-2;
+    int fib1=1;
+    int fib2=1;
+    int fibn;
+    cout << fib1 << endl;
+    cout << fib2 << endl;
+    while (n>0){
+        fibn= fib1+fib2;
+        cout << fibn <<endl;
+        fib1=fib2;
+        fib2=fibn;
+        n=n-1;
+    }
+}

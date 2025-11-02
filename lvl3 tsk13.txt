@@ -1,0 +1,18 @@
+#include <iostream>
+using namespace std;
+int main(){
+    int n,teze=0;
+    cin >> n;
+    int k=n;
+    while (n>0){
+        int q= n%10;
+        teze=teze*10+q;
+        n=n/10;
+    }
+    if (teze==k){
+        cout << "polindrom";
+    }
+    else {
+        cout << "polindrom deyil";
+    }
+}
